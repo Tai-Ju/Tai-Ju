@@ -1,6 +1,6 @@
 # 👋 Hi, I'm 劉玳如 (Tai-Ju Liu)
 
-> **AI Application Engineer** · Local LLM / RAG · Computer Vision · Healthcare Data Integration
+> **AI Application Engineer** · Local LLM / RAG · Computer Vision · Healthcare Data Integration<br>
 > 生技公司 FDE（Forward Deployed Engineer）｜國立臺北護理健康大學 資訊管理所碩士生（2027 預計畢業）
 
 我把 AI 模型與資料系統**落地成可以每天被使用的工具**：從需求訪談、資料整理、模型或規則設計，到部署給現場人員使用。
