@@ -13,8 +13,8 @@
 ## ⭐ 代表作
 
 ### 💊 [drug-rag-pipeline](https://github.com/Tai-Ju/drug-rag-pipeline)｜地端 LLM 用藥建議系統　[▶ Demo](https://tai-ju.github.io/drug-rag-pipeline/demo.html)
-醫院資料不能上雲，因此在院內 GPU 上建置**全程離線**的 RAG 系統，以藥事指引為知識庫，支援中英混合查詢。碩士論文主題。
-`Ollama` `ChromaDB` `SentenceTransformer` `Python`
+以約 17 萬筆公開藥品資料建立知識庫，結合**混合式檢索（向量 + BM25）**與 4 個本地模型，全程離線產出附來源的 SOAP 格式藥事諮詢草稿。碩士論文主題。
+`Ollama` `ChromaDB` `BGE-M3` `BM25` `Python`
 
 ### 🫁 [chest-xray-ai](https://github.com/Tai-Ju/chest-xray-ai)｜胸部 X 光肺炎偵測
 以 YOLOv8 做病灶偵測，**mAP50 = 0.973**；另比較 LeNet／AlexNet／VGG16 的分類表現。
